@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "date": "2026-11-29",
-  "updatedAt": "2026-11-30T03:53:36.439Z",
+  "updatedAt": "2026-12-02T17:58:14.195Z",
   "items": [
+    {
+      "id": "external:7bd99e5c33e2c993d40c8487",
+      "origin": "external",
+      "sourceId": "sports-google-news",
+      "date": "2026-11-29",
+      "weekday": "",
+      "edition": "",
+      "kind": "external",
+      "rank": 99,
+      "category": "SPORTS",
+      "categoryLabel": "SPORTS",
+      "topic": "",
+      "catClass": "",
+      "title": "농구 2027 FIBA 남자 월드컵 아시아 예선: 한국 대표팀 윈도우5 경기 결과 - Olympic Channel",
+      "summary": "농구 2027 FIBA 남자 월드컵 아시아 예선: 한국 대표팀 윈도우5 경기 결과 &nbsp;&nbsp; Olympic Channel",
+      "detail": "농구 2027 FIBA 남자 월드컵 아시아 예선: 한국 대표팀 윈도우5 경기 결과 &nbsp;&nbsp; Olympic Channel",
+      "source": "Olympic Channel",
+      "sourceDomain": "olympics.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMmlTcXFadUFpR3g2LVk4S243MHNvUGpzeGo0UjlYVUlTYzVPdTF6aVQ1eERRanJhVVczX3AwQ0ZRaGNnTUpYdW53NFlaQ3hBYkV2VGQzR3dVMjlIV2NfbUFzMzRER2QwY0NnN0pSb2FHeXYzTGlkM21KMi1ITHFWWC0xeERzS0toVnFMWU54am9DWURUX0VyZ0otdDU0UnVNbEN2U3dMTmQyZnNQVldEWVVyX1Y0T01x?oc=5",
+      "author": "",
+      "collectedAt": "2026-12-02T17:58:13.724Z",
+      "searchText": "농구 2027 fiba 남자 월드컵 아시아 예선: 한국 대표팀 윈도우5 경기 결과 - olympic channel 농구 2027 fiba 남자 월드컵 아시아 예선: 한국 대표팀 윈도우5 경기 결과 &nbsp;&nbsp; olympic channel olympic channel olympics.com sports"
+    },
     {
       "id": "external:ebbe2719f1e5f823885a5ed1",
       "origin": "external",
