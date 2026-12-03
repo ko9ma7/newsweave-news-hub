@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "date": "2026-11-26",
-  "updatedAt": "2026-11-28T04:28:28.810Z",
+  "updatedAt": "2026-12-03T21:57:10.981Z",
   "items": [
+    {
+      "id": "external:40421643b155182cd5e5f7a3",
+      "origin": "external",
+      "sourceId": "sports-google-news",
+      "date": "2026-11-26",
+      "weekday": "",
+      "edition": "",
+      "kind": "external",
+      "rank": 99,
+      "category": "SPORTS",
+      "categoryLabel": "SPORTS",
+      "topic": "",
+      "catClass": "",
+      "title": "농구 대표팀, 월드컵 아시아 예선에서 카타르에 74-52 승 - MBC 뉴스",
+      "summary": "농구 대표팀, 월드컵 아시아 예선에서 카타르에 74-52 승 &nbsp;&nbsp; MBC 뉴스",
+      "detail": "농구 대표팀, 월드컵 아시아 예선에서 카타르에 74-52 승 &nbsp;&nbsp; MBC 뉴스",
+      "source": "MBC 뉴스",
+      "sourceDomain": "imnews.imbc.com",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1seVo1VnpKVkh4em1rSGxrOU9HUFpUQTNYSGFkNG5MbEtiamRsTzFFdWhjMzBtcTZNVHFmNktJSS1pN2IxM3hzTVZEMVBPWFFHeHRLa2lHRm81ZkNPdHUwdWJRNlF6TXdVazVrZktwVXZzei1QRHfSAXZBVV95cUxNSUZXM0JiNFdJdkd2Y2lWWXZsMVJ6ZWtHZ3E4OVQtNXdTRktCRVJwbEpTcHpCZThiMGlHTkM4a210eF96ZUtvRkRPZmlxQldFUmxRQnlsbGd5YUtnYmw3SW5qa0RqY3pkVjRFUEQtWmZOWmFoemRR?oc=5",
+      "author": "",
+      "collectedAt": "2026-12-03T21:57:10.582Z",
+      "searchText": "농구 대표팀, 월드컵 아시아 예선에서 카타르에 74-52 승 - mbc 뉴스 농구 대표팀, 월드컵 아시아 예선에서 카타르에 74-52 승 &nbsp;&nbsp; mbc 뉴스 mbc 뉴스 imnews.imbc.com sports"
+    },
     {
       "id": "external:80479a5b564a3a9fd3a8c8b3",
       "origin": "external",

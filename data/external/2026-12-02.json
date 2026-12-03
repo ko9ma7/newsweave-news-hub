@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T17:58:14.191Z",
+  "updatedAt": "2026-12-03T21:57:10.983Z",
   "items": [
+    {
+      "id": "external:a12e331aad002857d2aa421e",
+      "origin": "external",
+      "sourceId": "ai-google-news",
+      "date": "2026-12-02",
+      "weekday": "",
+      "edition": "",
+      "kind": "external",
+      "rank": 99,
+      "category": "AI",
+      "categoryLabel": "AI",
+      "topic": "",
+      "catClass": "",
+      "title": "부산시, 인공지능 기본조례 시행…AI 산업 생태계 조성 - 연합뉴스",
+      "summary": "부산시, 인공지능 기본조례 시행…AI 산업 생태계 조성 &nbsp;&nbsp; 연합뉴스",
+      "detail": "부산시, 인공지능 기본조례 시행…AI 산업 생태계 조성 &nbsp;&nbsp; 연합뉴스",
+      "source": "연합뉴스",
+      "sourceDomain": "yna.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWVTBTM2NUTjhGLUwtTDJnMzBHblNfVWs5bFNzVXFhRS12VExWS2ttQ3lKT0hIWWpJXzdNa05UYW5uZ1I2U1cybFE1TkwzNy1yZ3hZZUd2dU9yUTDSAWBBVV95cUxPSTcyTlZ5RDYyX2V4RXBQRUt4VkUyN0Zpa09KN3dNOWZfdzh4S2dnSlByUmQ2NFZOM2JVcy1pMTItbHF6dGFlaTVhRzlDMl9VMTN2TDN3MF9zV3hmTTZSc18?oc=5",
+      "author": "",
+      "collectedAt": "2026-12-03T21:57:10.971Z",
+      "searchText": "부산시, 인공지능 기본조례 시행…ai 산업 생태계 조성 - 연합뉴스 부산시, 인공지능 기본조례 시행…ai 산업 생태계 조성 &nbsp;&nbsp; 연합뉴스 연합뉴스 yna.co.kr ai"
+    },
     {
       "id": "external:cf83f2d6d3d83c34d861cebb",
       "origin": "external",
