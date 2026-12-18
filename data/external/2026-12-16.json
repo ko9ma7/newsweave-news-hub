@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-16",
-  "updatedAt": "2026-12-17T02:57:32.746Z",
+  "updatedAt": "2026-12-18T01:54:43.948Z",
   "items": [
+    {
+      "id": "external:8f55e0c5811b4bf82072bd76",
+      "origin": "external",
+      "sourceId": "world-google-news",
+      "date": "2026-12-16",
+      "weekday": "",
+      "edition": "",
+      "kind": "external",
+      "rank": 99,
+      "category": "WORLD",
+      "categoryLabel": "WORLD",
+      "topic": "",
+      "catClass": "",
+      "title": "'가능한 사랑' 전도연, 美팜스프링스국제영화제 공로상 수상 - 연합뉴스",
+      "summary": "'가능한 사랑' 전도연, 美팜스프링스국제영화제 공로상 수상 &nbsp;&nbsp; 연합뉴스",
+      "detail": "'가능한 사랑' 전도연, 美팜스프링스국제영화제 공로상 수상 &nbsp;&nbsp; 연합뉴스",
+      "source": "연합뉴스",
+      "sourceDomain": "yna.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sV3VKUEhRWW13eS11eTVDZHhFSjhGazAycmNsdG1pUGtQRG1nZFYtLXlOMVViNlhXRExYMUhaaXRpUlZhNmxtcWJDM0RZTjZoQW1hVTNjSEtQbk3SAWBBVV95cUxNNlRSc3AwTWZhUGxoU0d5ZEI3cjZzSnd6TUE4cHVBc3doVEJpR1lLRi02VUhqTHptUjlSaWZZY2U5Z0NQTVNPR202bm53SkpQb2ZNMW1PMTAyU2l4TXZzLW4?oc=5",
+      "author": "",
+      "collectedAt": "2026-12-18T01:54:39.883Z",
+      "searchText": "'가능한 사랑' 전도연, 美팜스프링스국제영화제 공로상 수상 - 연합뉴스 '가능한 사랑' 전도연, 美팜스프링스국제영화제 공로상 수상 &nbsp;&nbsp; 연합뉴스 연합뉴스 yna.co.kr world"
+    },
     {
       "id": "external:2961b9b36af960f191283e9f",
       "origin": "external",
