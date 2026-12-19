@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-16",
-  "updatedAt": "2026-12-18T01:54:43.948Z",
+  "updatedAt": "2026-12-19T01:50:42.590Z",
   "items": [
+    {
+      "id": "external:73fe4abef6c1d84627f20bd8",
+      "origin": "external",
+      "sourceId": "space-google-news",
+      "date": "2026-12-16",
+      "weekday": "",
+      "edition": "",
+      "kind": "external",
+      "rank": 99,
+      "category": "SPACE",
+      "categoryLabel": "SPACE",
+      "topic": "",
+      "catClass": "",
+      "title": "[속보] 합참 \"북한, 서해상으로 미상 발사체 발사\" - 연합뉴스",
+      "summary": "[속보] 합참 \"북한, 서해상으로 미상 발사체 발사\" &nbsp;&nbsp; 연합뉴스",
+      "detail": "[속보] 합참 \"북한, 서해상으로 미상 발사체 발사\" &nbsp;&nbsp; 연합뉴스",
+      "source": "연합뉴스",
+      "sourceDomain": "yna.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKbHBQM0g5Y0JBTFB5WVFieTRvM2x5T1FqVTdvSFB0bV9XVzlJLVd5ZEdHZmY2UkhCVV9CMHI2YVFXb3VidFNBSU1Bd3RiMHpSNC1Jd3FocFUtYXdELVBhRNIBYEFVX3lxTFBKbHBQM0g5Y0JBTFB5WVFieTRvM2x5T1FqVTdvSFB0bV9XVzlJLVd5ZEdHZmY2UkhCVV9CMHI2YVFXb3VidFNBSU1Bd3RiMHpSNC1Jd3FocFUtYXdELVBhRA?oc=5",
+      "author": "",
+      "collectedAt": "2026-12-19T01:50:41.194Z",
+      "searchText": "[속보] 합참 \"북한, 서해상으로 미상 발사체 발사\" - 연합뉴스 [속보] 합참 \"북한, 서해상으로 미상 발사체 발사\" &nbsp;&nbsp; 연합뉴스 연합뉴스 yna.co.kr space"
+    },
     {
       "id": "external:8f55e0c5811b4bf82072bd76",
       "origin": "external",
