@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-06",
-  "updatedAt": "2026-12-07T03:58:01.315Z",
+  "updatedAt": "2026-12-20T01:38:32.000Z",
   "items": [
+    {
+      "id": "external:655a0dcb11906b757e73bee9",
+      "origin": "external",
+      "sourceId": "health-google-news",
+      "date": "2026-12-06",
+      "weekday": "",
+      "edition": "",
+      "kind": "external",
+      "rank": 99,
+      "category": "HEALTH",
+      "categoryLabel": "HEALTH",
+      "topic": "",
+      "catClass": "",
+      "title": "필수의료 최후의 보루 '내과'마저 무너진다…검체검사 수가 인하에 발 돌리는 전공의들 - MEDI:GATE NEWS",
+      "summary": "필수의료 최후의 보루 '내과'마저 무너진다…검체검사 수가 인하에 발 돌리는 전공의들 &nbsp;&nbsp; MEDI:GATE NEWS",
+      "detail": "필수의료 최후의 보루 '내과'마저 무너진다…검체검사 수가 인하에 발 돌리는 전공의들 &nbsp;&nbsp; MEDI:GATE NEWS",
+      "source": "MEDI:GATE NEWS",
+      "sourceDomain": "m.medigatenews.com",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8tM2RzM3dyQllmWl9PYkhiMml2ZktaMU9rcno3dE5ITFI0QlJGSmhnd1pDR0JiWG9ONUNhMjBjVG9vdGxhRVZBSzluaTlYc0NGLWplNg?oc=5",
+      "author": "",
+      "collectedAt": "2026-12-20T01:38:29.707Z",
+      "searchText": "필수의료 최후의 보루 '내과'마저 무너진다…검체검사 수가 인하에 발 돌리는 전공의들 - medi:gate news 필수의료 최후의 보루 '내과'마저 무너진다…검체검사 수가 인하에 발 돌리는 전공의들 &nbsp;&nbsp; medi:gate news medi:gate news m.medigatenews.com health"
+    },
     {
       "id": "external:6351f2207639ee187f1e239b",
       "origin": "external",

@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-14",
-  "updatedAt": "2026-12-15T16:21:49.473Z",
+  "updatedAt": "2026-12-20T01:38:31.995Z",
   "items": [
+    {
+      "id": "external:6d94b501091648a8bc4d3ec8",
+      "origin": "external",
+      "sourceId": "world-google-news",
+      "date": "2026-12-14",
+      "weekday": "",
+      "edition": "",
+      "kind": "external",
+      "rank": 99,
+      "category": "WORLD",
+      "categoryLabel": "WORLD",
+      "topic": "",
+      "catClass": "",
+      "title": "트럼프 \"이란·우크라전 끝내고 싶다\"…G20서 종전 강조 - 전남일보",
+      "summary": "트럼프 \"이란·우크라전 끝내고 싶다\"…G20서 종전 강조 &nbsp;&nbsp; 전남일보",
+      "detail": "트럼프 \"이란·우크라전 끝내고 싶다\"…G20서 종전 강조 &nbsp;&nbsp; 전남일보",
+      "source": "전남일보",
+      "sourceDomain": "jnilbo.com",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE91eHkxbUhXaXdGc1drd1lVYW5nX2tacmZfRnZsQmwtRkg4bVlNR1hQWEF3NnIzNnVNZjlUNkdsNVdTZ3VySWJEcjdzTmNsN3hQcWtZSFAzTWJKWTl1bVBKZ1phU2Zob3NEbzdmQ24yTQ?oc=5",
+      "author": "",
+      "collectedAt": "2026-12-20T01:38:27.872Z",
+      "searchText": "트럼프 \"이란·우크라전 끝내고 싶다\"…g20서 종전 강조 - 전남일보 트럼프 \"이란·우크라전 끝내고 싶다\"…g20서 종전 강조 &nbsp;&nbsp; 전남일보 전남일보 jnilbo.com world"
+    },
     {
       "id": "external:9f624992bf9b348e3f465fd1",
       "origin": "external",
