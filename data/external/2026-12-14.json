@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-14",
-  "updatedAt": "2026-12-20T01:38:31.995Z",
+  "updatedAt": "2026-12-25T02:52:24.068Z",
   "items": [
+    {
+      "id": "external:b5d1397aa70b2d7820c4f89a",
+      "origin": "external",
+      "sourceId": "space-google-news",
+      "date": "2026-12-14",
+      "weekday": "",
+      "edition": "",
+      "kind": "external",
+      "rank": 99,
+      "category": "SPACE",
+      "categoryLabel": "SPACE",
+      "topic": "",
+      "catClass": "",
+      "title": "\"이게 다 별이라고?\"...NASA가 공개한 우주의 민낯 [자막뉴스] - YTN",
+      "summary": "\"이게 다 별이라고?\"...NASA가 공개한 우주의 민낯 [자막뉴스] &nbsp;&nbsp; YTN",
+      "detail": "\"이게 다 별이라고?\"...NASA가 공개한 우주의 민낯 [자막뉴스] &nbsp;&nbsp; YTN",
+      "source": "YTN",
+      "sourceDomain": "ytn.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoaEhzb18yblVXVFZXX2thOWFteW1CNW90NEVUTFVXeXRwRE9TYXl0Sl9Fc2ZwWl9WeU9SM2xWbmVEVzVjQnB3NWN5c1dHSFprbF9uNmFpT3J5eHpkeUE?oc=5",
+      "author": "",
+      "collectedAt": "2026-12-25T02:52:22.777Z",
+      "searchText": "\"이게 다 별이라고?\"...nasa가 공개한 우주의 민낯 [자막뉴스] - ytn \"이게 다 별이라고?\"...nasa가 공개한 우주의 민낯 [자막뉴스] &nbsp;&nbsp; ytn ytn ytn.co.kr space"
+    },
     {
       "id": "external:6d94b501091648a8bc4d3ec8",
       "origin": "external",
