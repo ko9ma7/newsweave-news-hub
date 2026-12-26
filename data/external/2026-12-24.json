@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-24",
-  "updatedAt": "2026-12-25T02:52:24.061Z",
+  "updatedAt": "2026-12-26T02:43:15.812Z",
   "items": [
+    {
+      "id": "external:461c38d7944bf4c6b0d172bd",
+      "origin": "external",
+      "sourceId": "science-google-news",
+      "date": "2026-12-24",
+      "weekday": "",
+      "edition": "",
+      "kind": "external",
+      "rank": 99,
+      "category": "SCIENCE",
+      "categoryLabel": "SCIENCE",
+      "topic": "",
+      "catClass": "",
+      "title": "첫 국가과학기술자 17명 선정…내년 초 추가 지정 - 연합뉴스",
+      "summary": "첫 국가과학기술자 17명 선정…내년 초 추가 지정 &nbsp;&nbsp; 연합뉴스",
+      "detail": "첫 국가과학기술자 17명 선정…내년 초 추가 지정 &nbsp;&nbsp; 연합뉴스",
+      "source": "연합뉴스",
+      "sourceDomain": "yna.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UTkNZMnJKeGJicUJ4N2FEN0paR3ljNm9ma2RKbVlPZlljTk1XOWJPckUwZEZSRHM4Um8zY3FrZmpWdk16Y3kzNk5vWFRaVVhBWTNnRlk4V0JQMEHSAWBBVV95cUxNTDB3aTZ0YXNmczV5cW13Umg3alFaMkpMUDF5dEUyaENDN0RmUlRaSDEtZDdQMmhTc1ZiNXFLdXFfUjFhdHZ5VDNKVDdQZkZNcGtPaEpBQkNJQ0VDWmhHckQ?oc=5",
+      "author": "",
+      "collectedAt": "2026-12-26T02:43:13.023Z",
+      "searchText": "첫 국가과학기술자 17명 선정…내년 초 추가 지정 - 연합뉴스 첫 국가과학기술자 17명 선정…내년 초 추가 지정 &nbsp;&nbsp; 연합뉴스 연합뉴스 yna.co.kr science"
+    },
     {
       "id": "external:6d660775bc734367d4fdc659",
       "origin": "external",
