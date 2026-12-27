@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-17",
-  "updatedAt": "2026-12-20T01:38:31.998Z",
+  "updatedAt": "2026-12-27T02:11:28.935Z",
   "items": [
+    {
+      "id": "external:6bd4ab3e477320ed20c8dc01",
+      "origin": "external",
+      "sourceId": "world-google-news",
+      "date": "2026-12-17",
+      "weekday": "",
+      "edition": "",
+      "kind": "external",
+      "rank": 99,
+      "category": "WORLD",
+      "categoryLabel": "WORLD",
+      "topic": "",
+      "catClass": "",
+      "title": "[2026결산] 연합뉴스 선정 10대 국제뉴스 - 연합뉴스",
+      "summary": "[2026결산] 연합뉴스 선정 10대 국제뉴스 &nbsp;&nbsp; 연합뉴스",
+      "detail": "[2026결산] 연합뉴스 선정 10대 국제뉴스 &nbsp;&nbsp; 연합뉴스",
+      "source": "연합뉴스",
+      "sourceDomain": "yna.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yTGMwWVZZdTdnMC04RzFDaFd5cjhtMVFtdzR1MWloUktrckNPcjJCSmV5dlpSaFVTaEs5NlBTcjRkWkt6ck1MNTItVlNKOWZXVEl6MGRqeGtFMTDSAWBBVV95cUxPd1JxVTZJOGluZUpybUxNNm9PR2dlNTl5c0J3MlhscUwyWEpnbS1SLUx1WVhwWF83c0pBWWJ1YTNOanZ1aEh1bjhrUFZvdTh6NHB4TzhVNF80ZUZ1OXZvU24?oc=5",
+      "author": "",
+      "collectedAt": "2026-12-27T02:11:24.724Z",
+      "searchText": "[2026결산] 연합뉴스 선정 10대 국제뉴스 - 연합뉴스 [2026결산] 연합뉴스 선정 10대 국제뉴스 &nbsp;&nbsp; 연합뉴스 연합뉴스 yna.co.kr world"
+    },
     {
       "id": "external:8de83b4112a59dea122f3794",
       "origin": "external",

@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-23",
-  "updatedAt": "2026-12-24T02:59:35.419Z",
+  "updatedAt": "2026-12-27T02:11:28.942Z",
   "items": [
+    {
+      "id": "external:dc04b82a39aec2334dabe9bd",
+      "origin": "external",
+      "sourceId": "ai-google-news",
+      "date": "2026-12-23",
+      "weekday": "",
+      "edition": "",
+      "kind": "external",
+      "rank": 99,
+      "category": "AI",
+      "categoryLabel": "AI",
+      "topic": "",
+      "catClass": "",
+      "title": "베트남, 인공지능(AI)이 고용시장 ‘다이아몬드형’으로 재편 - KBS 뉴스",
+      "summary": "베트남, 인공지능(AI)이 고용시장 ‘다이아몬드형’으로 재편 &nbsp;&nbsp; KBS 뉴스",
+      "detail": "베트남, 인공지능(AI)이 고용시장 ‘다이아몬드형’으로 재편 &nbsp;&nbsp; KBS 뉴스",
+      "source": "KBS 뉴스",
+      "sourceDomain": "news.kbs.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE13WEhwUUNXeE54bnNoNWVkWm1xMllZVDZUN3hkSmU5ZENpLXg2a3JneHctcGN6Zy1ldDU2a3UwZ1lTTy1EYkFUUk1CS2wwSDVCQTNhN3lnRVRzTm5KczgwbW9aMDBpUQ?oc=5",
+      "author": "",
+      "collectedAt": "2026-12-27T02:11:28.926Z",
+      "searchText": "베트남, 인공지능(ai)이 고용시장 ‘다이아몬드형’으로 재편 - kbs 뉴스 베트남, 인공지능(ai)이 고용시장 ‘다이아몬드형’으로 재편 &nbsp;&nbsp; kbs 뉴스 kbs 뉴스 news.kbs.co.kr ai"
+    },
     {
       "id": "external:e858d0fa81ebc5ee8aec186b",
       "origin": "external",
