@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-25",
-  "updatedAt": "2026-12-26T02:43:15.810Z",
+  "updatedAt": "2026-12-28T02:37:28.711Z",
   "items": [
+    {
+      "id": "external:5e3f24c42863c0375c8f2ce3",
+      "origin": "external",
+      "sourceId": "world-google-news",
+      "date": "2026-12-25",
+      "weekday": "",
+      "edition": "",
+      "kind": "external",
+      "rank": 99,
+      "category": "WORLD",
+      "categoryLabel": "WORLD",
+      "topic": "",
+      "catClass": "",
+      "title": "국내 대학·기업 해킹한 ‘국제 랜섬웨어’ 조직원 송환 - KBS 뉴스",
+      "summary": "국내 대학·기업 해킹한 ‘국제 랜섬웨어’ 조직원 송환 &nbsp;&nbsp; KBS 뉴스",
+      "detail": "국내 대학·기업 해킹한 ‘국제 랜섬웨어’ 조직원 송환 &nbsp;&nbsp; KBS 뉴스",
+      "source": "KBS 뉴스",
+      "sourceDomain": "news.kbs.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBkREtEZFh0WVhYaklFMEU4WVpSWDhWNGRoOWRUeXo1MkJXekQySW13cFd0UjV4VW43QWNuVzRzcDBSb24yV3dqOUVxVFhNVmdIU3I1THg0dkJXQlJFbkpmaEI5Y2lYZw?oc=5",
+      "author": "",
+      "collectedAt": "2026-12-28T02:37:24.657Z",
+      "searchText": "국내 대학·기업 해킹한 ‘국제 랜섬웨어’ 조직원 송환 - kbs 뉴스 국내 대학·기업 해킹한 ‘국제 랜섬웨어’ 조직원 송환 &nbsp;&nbsp; kbs 뉴스 kbs 뉴스 news.kbs.co.kr world"
+    },
     {
       "id": "external:64a9fe2cec3e9d262a352bfa",
       "origin": "external",
