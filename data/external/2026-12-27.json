@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-27",
-  "updatedAt": "2026-12-28T02:37:28.709Z",
+  "updatedAt": "2026-12-29T04:32:06.808Z",
   "items": [
+    {
+      "id": "external:c7f4c74b133a617234d755ab",
+      "origin": "external",
+      "sourceId": "world-google-news",
+      "date": "2026-12-27",
+      "weekday": "",
+      "edition": "",
+      "kind": "external",
+      "rank": 99,
+      "category": "WORLD",
+      "categoryLabel": "WORLD",
+      "topic": "",
+      "catClass": "",
+      "title": "오송화장품뷰티엑스포, ‘국제 인증 전시’ 획득 - KBS 뉴스",
+      "summary": "오송화장품뷰티엑스포, ‘국제 인증 전시’ 획득 &nbsp;&nbsp; KBS 뉴스",
+      "detail": "오송화장품뷰티엑스포, ‘국제 인증 전시’ 획득 &nbsp;&nbsp; KBS 뉴스",
+      "source": "KBS 뉴스",
+      "sourceDomain": "news.kbs.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9CR1NEYlozZ01pYThjRmpncHlyRnFyOEdVdjl4ZDJYbjFUQzRBODVBUUlFT3RwQjBfVFRoeF9STjdRdjVhRWtlX1M0czg5eERMN0xlLUhxcVJMQjdEVW1HdWNIU3dKQQ?oc=5",
+      "author": "",
+      "collectedAt": "2026-12-29T04:32:02.774Z",
+      "searchText": "오송화장품뷰티엑스포, ‘국제 인증 전시’ 획득 - kbs 뉴스 오송화장품뷰티엑스포, ‘국제 인증 전시’ 획득 &nbsp;&nbsp; kbs 뉴스 kbs 뉴스 news.kbs.co.kr world"
+    },
     {
       "id": "external:c4e6ecc3e93d83a09bb4da9a",
       "origin": "external",
