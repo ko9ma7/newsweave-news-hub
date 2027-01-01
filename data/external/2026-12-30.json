@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-30",
-  "updatedAt": "2026-12-31T03:21:27.616Z",
+  "updatedAt": "2027-01-01T03:28:56.377Z",
   "items": [
+    {
+      "id": "external:5939d8ab8e9c6867e528830a",
+      "origin": "external",
+      "sourceId": "world-google-news",
+      "date": "2026-12-30",
+      "weekday": "",
+      "edition": "",
+      "kind": "external",
+      "rank": 99,
+      "category": "WORLD",
+      "categoryLabel": "WORLD",
+      "topic": "",
+      "catClass": "",
+      "title": "트럼프 \"서반구 공산주의 타도\"…쿠바 독재 압박·후속 조치 예고 - 전남일보|진일보",
+      "summary": "트럼프 \"서반구 공산주의 타도\"…쿠바 독재 압박·후속 조치 예고 &nbsp;&nbsp; 전남일보|진일보",
+      "detail": "트럼프 \"서반구 공산주의 타도\"…쿠바 독재 압박·후속 조치 예고 &nbsp;&nbsp; 전남일보|진일보",
+      "source": "전남일보|진일보",
+      "sourceDomain": "jnilbo.com",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAwUmd6bDY0REd4N0Y3djNIeUlGczNCZ19PdE9PZkhUQnRRb2hVU015WTBwLUlObXFjNmFvRmxJNlc2UkFsSUNuM2E4NE1Sc0tLaU5nOHU2RUZ0YVFHbHNHaDZSQ09aYWhYTU1WQTd2RQ?oc=5",
+      "author": "",
+      "collectedAt": "2027-01-01T03:28:52.302Z",
+      "searchText": "트럼프 \"서반구 공산주의 타도\"…쿠바 독재 압박·후속 조치 예고 - 전남일보|진일보 트럼프 \"서반구 공산주의 타도\"…쿠바 독재 압박·후속 조치 예고 &nbsp;&nbsp; 전남일보|진일보 전남일보|진일보 jnilbo.com world"
+    },
     {
       "id": "external:53ac111a01a63574073826a2",
       "origin": "external",
