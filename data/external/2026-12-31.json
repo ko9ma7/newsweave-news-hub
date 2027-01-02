@@ -1,8 +1,31 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-31",
-  "updatedAt": "2027-01-01T03:28:56.374Z",
+  "updatedAt": "2027-01-02T03:03:00.528Z",
   "items": [
+    {
+      "id": "external:2446c84763e3d9e80ed9066f",
+      "origin": "external",
+      "sourceId": "culture-google-news",
+      "date": "2026-12-31",
+      "weekday": "",
+      "edition": "",
+      "kind": "external",
+      "rank": 99,
+      "category": "CULTURE",
+      "categoryLabel": "CULTURE",
+      "topic": "",
+      "catClass": "",
+      "title": "[특집] 2026 한국영화 베스트 10 - 씨네21",
+      "summary": "[특집] 2026 한국영화 베스트 10 &nbsp;&nbsp; 씨네21",
+      "detail": "[특집] 2026 한국영화 베스트 10 &nbsp;&nbsp; 씨네21",
+      "source": "씨네21",
+      "sourceDomain": "cine21.com",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KUjRRbEM4WE5haWpaazY4Qk9sYjZna2NFTDQtdTFhSU8yM3ZSajAzejB5NUVicnpYMEg4OUdLMXNuaUZEVFBiWU9EYnRjSC1TeVl6VFZR?oc=5",
+      "author": "",
+      "collectedAt": "2027-01-02T03:02:59.642Z",
+      "searchText": "[특집] 2026 한국영화 베스트 10 - 씨네21 [특집] 2026 한국영화 베스트 10 &nbsp;&nbsp; 씨네21 씨네21 cine21.com culture"
+    },
     {
       "id": "external:1edc73fd78642779d1e517eb",
       "origin": "external",
